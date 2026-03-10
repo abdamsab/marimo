@@ -1,0 +1,80 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.19.6"
+  },
+  "cells": [
+    {
+      "id": "setup",
+      "code_hash": "6e0d9652cd52696cdd69dd4e6a447f86",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Hbol",
+      "code_hash": "d93aa4834a3c493a2b47c46440eb46df",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "MJUe",
+      "code_hash": "d4e3c3646831ae62d5719b23f6afabb5",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "vblA",
+      "code_hash": "9ef70cc31e1a80a37d98861c9852d3d5",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='vblA-0' random-id='86de52e3-f392-46d9-ae18-77a846d4691e'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;Delivery_No&#92;&quot;:&#92;&quot;0206195211&#92;&quot;,&#92;&quot;STPO_Number&#92;&quot;:&#92;&quot;NG30009712&#92;&quot;,&#92;&quot;Dispatch_Date&#92;&quot;:&#92;&quot;2025-11-15&#92;&quot;,&#92;&quot;Dispatch_Time&#92;&quot;:&#92;&quot;0 days 05:35:10&#92;&quot;,&#92;&quot;Received_Date&#92;&quot;:&#92;&quot;2025-12-01&#92;&quot;,&#92;&quot;Material&#92;&quot;:&#92;&quot;BAGBM_OBA_1100&#92;&quot;,&#92;&quot;Waybill&#92;&quot;:&#92;&quot;10000017286747&#92;&quot;,&#92;&quot;Drivers_Name&#92;&quot;:&#92;&quot;ISAH&#92;&quot;,&#92;&quot;Truck_No&#92;&quot;:&#92;&quot;DRA 743 XA&#92;&quot;,&#92;&quot;Issued_Qty&#92;&quot;:900,&#92;&quot;Dispatch_Plant&#92;&quot;:1100,&#92;&quot;Plant_Name&#92;&quot;:&#92;&quot;Obajana Plant - Line 3.&#92;&quot;,&#92;&quot;Depot&#92;&quot;:5118,&#92;&quot;Depot_Name&#92;&quot;:&#92;&quot;Depot-DAURA&#92;&quot;,&#92;&quot;Received_NotReceived&#92;&quot;:&#92;&quot;i&#92;&quot;,&#92;&quot;State&#92;&quot;:&#92;&quot;NW&#92;&quot;,&#92;&quot;Region&#92;&quot;:&#92;&quot;KATSINA&#92;&quot;,&#92;&quot;Location&#92;&quot;:&#92;&quot;DAURA&#92;&quot;,&#92;&quot;Material_Transported&#92;&quot;:&#92;&quot;BM, 50KG BAGGED CEM2 OBA&#92;&quot;,&#92;&quot;id&#92;&quot;:1},{&#92;&quot;Delivery_No&#92;&quot;:&#92;&quot;0212376894&#92;&quot;,&#92;&quot;STPO_Number&#92;&quot;:&#92;&quot;NG30009976&#92;&quot;,&#92;&quot;Dispatch_Date&#92;&quot;:&#92;&quot;2025-11-15&#92;&quot;,&#92;&quot;Dispatch_Time&#92;&quot;:&#92;&quot;0 days 00:36:59&#92;&quot;,&#92;&quot;Received_Date&#92;&quot;:&#92;&quot;2025-11-15&#92;&quot;,&#92;&quot;Material&#92;&quot;:&#92;&quot;BAG2N_IBE_3000&#92;&quot;,&#92;&quot;Waybill&#92;&quot;:&#92;&quot;10000017286443&#92;&quot;,&#92;&quot;Drivers_Name&#92;&quot;:&#92;&quot;PAUL PHILIP&#92;&quot;,&#92;&quot;Truck_No&#92;&quot;:&#92;&quot;WDL388ZY&#92;&quot;,&#92;&quot;Issued_Qty&#92;&quot;:600,&#92;&quot;Dispatch_Plant&#92;&quot;:3000,&#92;&quot;Plant_Name&#92;&quot;:&#92;&quot;DCP: Ibese&#92;&quot;,&#92;&quot;Depot&#92;&quot;:5057,&#92;&quot;Depot_Name&#92;&quot;:&#92;&quot;Depot-LEKKI 2&#92;&quot;,&#92;&quot;Received_NotReceived&#92;&quot;:&#92;&quot;Q&#92;&quot;,&#92;&quot;State&#92;&quot;:&#92;&quot;LAGOS&#92;&quot;,&#92;&quot;Region&#92;&quot;:&#92;&quot;LAGOS&#92;&quot;,&#92;&quot;Location&#92;&quot;:&#92;&quot;LEKKI&#92;&quot;,&#92;&quot;Material_Transported&#92;&quot;:&#92;&quot;42.5N,50KG BAGGED CEM2 IBE LINE 1&amp;2&#92;&quot;,&#92;&quot;id&#92;&quot;:2},{&#92;&quot;Delivery_No&#92;&quot;:&#92;&quot;0212380181&#92;&quot;,&#92;&quot;STPO_Number&#92;&quot;:&#92;&quot;4800051652&#92;&quot;,&#92;&quot;Dispatch_Date&#92;&quot;:&#92;&quot;2025-11-15&#92;&quot;,&#92;&quot;Dispatch_Time&#92;&quot;:&#92;&quot;0 days 01:29:24&#92;&quot;,&#92;&quot;Received_Date&#92;&quot;:&#92;&quot;2025-11-15&#92;&quot;,&#92;&quot;Material&#92;&quot;:&#92;&quot;BAG2N_IBE_3000&#92;&quot;,&#92;&quot;Waybill&#92;&quot;:&#92;&quot;10000017286500&#92;&quot;,&#92;&quot;Drivers_Name&#92;&quot;:&#92;&quot;ENESI HARUNA ONORUOIZA&#92;&quot;,&#92;&quot;Truck_No&#92;&quot;:&#92;&quot;STK 519 XA&#92;&quot;,&#92;&quot;Issued_Qty&#92;&quot;:900,&#92;&quot;Dispatch_Plant&#92;&quot;:3000,&#92;&quot;Plant_Name&#92;&quot;:&#92;&quot;DCP: Ibese&#92;&quot;,&#92;&quot;Depot&#92;&quot;:5022,&#92;&quot;Depot_Name&#92;&quot;:&#92;&quot;Depot-IKORODU&#92;&quot;,&#92;&quot;Received_NotReceived&#92;&quot;:&#92;&quot;Q&#92;&quot;,&#92;&quot;State&#92;&quot;:&#92;&quot;LAGOS&#92;&quot;,&#92;&quot;Region&#92;&quot;:&#92;&quot;LAGOS&#92;&quot;,&#92;&quot;Location&#92;&quot;:&#92;&quot;IKORODU&#92;&quot;,&#92;&quot;Material_Transported&#92;&quot;:&#92;&quot;42.5N,50KG BAGGED CEM2 IBE LINE 1&amp;2&#92;&quot;,&#92;&quot;id&#92;&quot;:4},{&#92;&quot;Delivery_No&#92;&quot;:&#92;&quot;0212367224&#92;&quot;,&#92;&quot;STPO_Number&#92;&quot;:&#92;&quot;NG30009737&#92;&quot;,&#92;&quot;Dispatch_Date&#92;&quot;:&#92;&quot;2025-11-15&#92;&quot;,&#92;&quot;Dispatch_Time&#92;&quot;:&#92;&quot;0 days 01:28:49&#92;&quot;,&#92;&quot;Received_Date&#92;&quot;:&#92;&quot;2025-11-15&#92;&quot;,&#92;&quot;Material&#92;&quot;:&#92;&quot;BAG2N_IBE_3000&#92;&quot;,&#92;&quot;Waybill&#92;&quot;:&#92;&quot;10000017286499&#92;&quot;,&#92;&quot;Drivers_Name&#92;&quot;:&#92;&quot;AYOOLA AYUBA&#92;&quot;,&#92;&quot;Truck_No&#92;&quot;:&#92;&quot;KGM562XA&#92;&quot;,&#92;&quot;Issued_Qty&#92;&quot;:900,&#92;&quot;Dispatch_Plant&#92;&quot;:3000,&#92;&quot;Plant_Name&#92;&quot;:&#92;&quot;DCP: Ibese&#92;&quot;,&#92;&quot;Depot&#92;&quot;:5057,&#92;&quot;Depot_Name&#92;&quot;:&#92;&quot;Depot-LEKKI 2&#92;&quot;,&#92;&quot;Received_NotReceived&#92;&quot;:&#92;&quot;i&#92;&quot;,&#92;&quot;State&#92;&quot;:&#92;&quot;LAGOS&#92;&quot;,&#92;&quot;Region&#92;&quot;:&#92;&quot;LAGOS&#92;&quot;,&#92;&quot;Location&#92;&quot;:&#92;&quot;LEKKI&#92;&quot;,&#92;&quot;Material_Transported&#92;&quot;:&#92;&quot;42.5N,50KG BAGGED CEM2 IBE LINE 1&amp;2&#92;&quot;,&#92;&quot;id&#92;&quot;:6},{&#92;&quot;Delivery_No&#92;&quot;:&#92;&quot;0212363188&#92;&quot;,&#92;&quot;STPO_Number&#92;&quot;:&#92;&quot;4800050972&#92;&quot;,&#92;&quot;Dispatch_Date&#92;&quot;:&#92;&quot;2025-11-15&#92;&quot;,&#92;&quot;Dispatch_Time&#92;&quot;:&#92;&quot;0 days 04:09:13&#92;&quot;,&#92;&quot;Received_Date&#92;&quot;:&#92;&quot;2025-11-15&#92;&quot;,&#92;&quot;Material&#92;&quot;:&#92;&quot;BAG2N_IBE_3000&#92;&quot;,&#92;&quot;Waybill&#92;&quot;:&#92;&quot;10000017286690&#92;&quot;,&#92;&quot;Drivers_Name&#92;&quot;:&#92;&quot;SALE IBRAHIM&#92;&quot;,&#92;&quot;Truck_No&#92;&quot;:&#92;&quot;GWL 913 XB&#92;&quot;,&#92;&quot;Issued_Qty&#92;&quot;:900,&#92;&quot;Dispatch_Plant&#92;&quot;:3000,&#92;&quot;Plant_Name&#92;&quot;:&#92;&quot;DCP: Ibese&#92;&quot;,&#92;&quot;Depot&#92;&quot;:5176,&#92;&quot;Depot_Name&#92;&quot;:&#92;&quot;DEPOT-ABULE ADO&#92;&quot;,&#92;&quot;Received_NotReceived&#92;&quot;:&#92;&quot;i&#92;&quot;,&#92;&quot;State&#92;&quot;:&#92;&quot;LAGOS&#92;&quot;,&#92;&quot;Region&#92;&quot;:&#92;&quot;LAGOS&#92;&quot;,&#92;&quot;Location&#92;&quot;:&#92;&quot;BADAGRY&#92;&quot;,&#92;&quot;Material_Transported&#92;&quot;:&#92;&quot;42.5N,50KG BAGGED CEM2 IBE LINE 1&amp;2&#92;&quot;,&#92;&quot;id&#92;&quot;:8},{&#92;&quot;Delivery_No&#92;&quot;:&#92;&quot;0212379964&#92;&quot;,&#92;&quot;STPO_Number&#92;&quot;:&#92;&quot;4800051651&#92;&quot;,&#92;&quot;Dispatch_Date&#92;&quot;:&#92;&quot;2025-11-15&#92;&quot;,&#92;&quot;Dispatch_Time&#92;&quot;:&#92;&quot;0 days 08:14:15&#92;&quot;,&#92;&quot;Received_Date&#92;&quot;:&#92;&quot;2025-11-15&#92;&quot;,&#92;&quot;Material&#92;&quot;:&#92;&quot;BAG2N_IBE_3000&#92;&quot;,&#92;&quot;Waybill&#92;&quot;:&#92;&quot;10000017286873&#92;&quot;,&#92;&quot;Drivers_Name&#92;&quot;:&#92;&quot;SHAFIU ADAMU&#92;&quot;,&#92;&quot;Truck_No&#92;&quot;:&#92;&quot;KGM 532 XA&#92;&quot;,&#92;&quot;Issued_Qty&#92;&quot;:900,&#92;&quot;Dispatch_Plant&#92;&quot;:3000,&#92;&quot;Plant_Name&#92;&quot;:&#92;&quot;DCP: Ibese&#92;&quot;,&#92;&quot;Depot&#92;&quot;:5061,&#92;&quot;Depot_Name&#92;&quot;:&#92;&quot;Depot- ISOLO&#92;&quot;,&#92;&quot;Received_NotReceived&#92;&quot;:&#92;&quot;Q&#92;&quot;,&#92;&quot;State&#92;&quot;:&#92;&quot;LAGOS&#92;&quot;,&#92;&quot;Region&#92;&quot;:&#92;&quot;LAGOS&#92;&quot;,&#92;&quot;Location&#92;&quot;:&#92;&quot;ISOLO&#92;&quot;,&#92;&quot;Material_Transported&#92;&quot;:&#92;&quot;42.5N,50KG BAGGED CEM2 IBE LINE 1&amp;2&#92;&quot;,&#92;&quot;id&#92;&quot;:10},{&#92;&quot;Delivery_No&#92;&quot;:&#92;&quot;0317784334&#92;&quot;,&#92;&quot;STPO_Number&#92;&quot;:&#92;&quot;NG30010119&#92;&quot;,&#92;&quot;Dispatch_Date&#92;&quot;:&#92;&quot;2025-11-15&#92;&quot;,&#92;&quot;Dispatch_Time&#92;&quot;:&#92;&quot;0 days 00:31:43&#92;&quot;,&#92;&quot;Received_Date&#92;&quot;:&#92;&quot;2025-11-15&#92;&quot;,&#92;&quot;Material&#92;&quot;:&#92;&quot;BAG2N_IBE_3100&#92;&quot;,&#92;&quot;Waybill&#92;&quot;:&#92;&quot;10000017286434&#92;&quot;,&#92;&quot;Drivers_Name&#92;&quot;:&#92;&quot;AFUNSO SUNDAY&#92;&quot;,&#92;&quot;Truck_No&#92;&quot;:&#92;&quot;DTF914XA&#92;&quot;,&#92;&quot;Issued_Qty&#92;&quot;:900,&#92;&quot;Dispatch_Plant&#92;&quot;:3100,&#92;&quot;Plant_Name&#92;&quot;:&#92;&quot;DCP: Ibese Plant - Line 3 &amp; 4&#92;&quot;,&#92;&quot;Depot&#92;&quot;:5057,&#92;&quot;Depot_Name&#92;&quot;:&#92;&quot;Depot-LEKKI 2&#92;&quot;,&#92;&quot;Received_NotReceived&#92;&quot;:&#92;&quot;Q&#92;&quot;,&#92;&quot;State&#92;&quot;:&#92;&quot;LAGOS&#92;&quot;,&#92;&quot;Region&#92;&quot;:&#92;&quot;LAGOS&#92;&quot;,&#92;&quot;Location&#92;&quot;:&#92;&quot;LEKKI&#92;&quot;,&#92;&quot;Material_Transported&#92;&quot;:&#92;&quot;&#92;&#92;&#92;&#92;2.5N,50KG BAGGED CEM2 IBE LINE 3&amp;4&#92;&quot;,&#92;&quot;id&#92;&quot;:12},{&#92;&quot;Delivery_No&#92;&quot;:&#92;&quot;0212385994&#92;&quot;,&#92;&quot;STPO_Number&#92;&quot;:&#92;&quot;4800051861&#92;&quot;,&#92;&quot;Dispatch_Date&#92;&quot;:&#92;&quot;2025-11-15&#92;&quot;,&#92;&quot;Dispatch_Time&#92;&quot;:&#92;&quot;0 days 11:14:13&#92;&quot;,&#92;&quot;Received_Date&#92;&quot;:&#92;&quot;2025-11-15&#92;&quot;,&#92;&quot;Material&#92;&quot;:&#92;&quot;BAG2N_IBE_3000&#92;&quot;,&#92;&quot;Waybill&#92;&quot;:&#92;&quot;10000017287102&#92;&quot;,&#92;&quot;Drivers_Name&#92;&quot;:&#92;&quot;YAKUBU GARBA&#92;&quot;,&#92;&quot;Truck_No&#92;&quot;:&#92;&quot;RNG 557 XB&#92;&quot;,&#92;&quot;Issued_Qty&#92;&quot;:900,&#92;&quot;Dispatch_Plant&#92;&quot;:3000,&#92;&quot;Plant_Name&#92;&quot;:&#92;&quot;DCP: Ibese&#92;&quot;,&#92;&quot;Depot&#92;&quot;:5005,&#92;&quot;Depot_Name&#92;&quot;:&#92;&quot;Depot-ABULE-EGBA&#92;&quot;,&#92;&quot;Received_NotReceived&#92;&quot;:&#92;&quot;Q&#92;&quot;,&#92;&quot;State&#92;&quot;:&#92;&quot;LAGOS&#92;&quot;,&#92;&quot;Region&#92;&quot;:&#92;&quot;LAGOS&#92;&quot;,&#92;&quot;Location&#92;&quot;:&#92;&quot;ABULE EGBA&#92;&quot;,&#92;&quot;Material_Transported&#92;&quot;:&#92;&quot;42.5N,50KG BAGGED CEM2 IBE LINE 1&amp;2&#92;&quot;,&#92;&quot;id&#92;&quot;:14},{&#92;&quot;Delivery_No&#92;&quot;:&#92;&quot;0212367179&#92;&quot;,&#92;&quot;STPO_Number&#92;&quot;:&#92;&quot;NG30009737&#92;&quot;,&#92;&quot;Dispatch_Date&#92;&quot;:&#92;&quot;2025-11-15&#92;&quot;,&#92;&quot;Dispatch_Time&#92;&quot;:&#92;&quot;0 days 03:36:22&#92;&quot;,&#92;&quot;Received_Date&#92;&quot;:&#92;&quot;2025-11-15&#92;&quot;,&#92;&quot;Material&#92;&quot;:&#92;&quot;BAG2N_IBE_3000&#92;&quot;,&#92;&quot;Waybill&#92;&quot;:&#92;&quot;10000017286612&#92;&quot;,&#92;&quot;Drivers_Name&#92;&quot;:&#92;&quot;OSUOLALE OLUWASEYI&#92;&quot;,&#92;&quot;Truck_No&#92;&quot;:&#92;&quot;DTF909XA&#92;&quot;,&#92;&quot;Issued_Qty&#92;&quot;:900,&#92;&quot;Dispatch_Plant&#92;&quot;:3000,&#92;&quot;Plant_Name&#92;&quot;:&#92;&quot;DCP: Ibese&#92;&quot;,&#92;&quot;Depot&#92;&quot;:5057,&#92;&quot;Depot_Name&#92;&quot;:&#92;&quot;Depot-LEKKI 2&#92;&quot;,&#92;&quot;Received_NotReceived&#92;&quot;:&#92;&quot;i&#92;&quot;,&#92;&quot;State&#92;&quot;:&#92;&quot;LAGOS&#92;&quot;,&#92;&quot;Region&#92;&quot;:&#92;&quot;LAGOS&#92;&quot;,&#92;&quot;Location&#92;&quot;:&#92;&quot;LEKKI&#92;&quot;,&#92;&quot;Material_Transported&#92;&quot;:&#92;&quot;42.5N,50KG BAGGED CEM2 IBE LINE 1&amp;2&#92;&quot;,&#92;&quot;id&#92;&quot;:16},{&#92;&quot;Delivery_No&#92;&quot;:&#92;&quot;0317783808&#92;&quot;,&#92;&quot;STPO_Number&#92;&quot;:&#92;&quot;4800051735&#92;&quot;,&#92;&quot;Dispatch_Date&#92;&quot;:&#92;&quot;2025-11-15&#92;&quot;,&#92;&quot;Dispatch_Time&#92;&quot;:&#92;&quot;0 days 03:51:31&#92;&quot;,&#92;&quot;Received_Date&#92;&quot;:&#92;&quot;2025-11-15&#92;&quot;,&#92;&quot;Material&#92;&quot;:&#92;&quot;BAG2N_IBE_3100&#92;&quot;,&#92;&quot;Waybill&#92;&quot;:&#92;&quot;10000017286623&#92;&quot;,&#92;&quot;Drivers_Name&#92;&quot;:&#92;&quot;KABIR MOHAMMED HASHIMU&#92;&quot;,&#92;&quot;Truck_No&#92;&quot;:&#92;&quot;HJA 870 XB&#92;&quot;,&#92;&quot;Issued_Qty&#92;&quot;:900,&#92;&quot;Dispatch_Plant&#92;&quot;:3100,&#92;&quot;Plant_Name&#92;&quot;:&#92;&quot;DCP: Ibese Plant - Line 3 &amp; 4&#92;&quot;,&#92;&quot;Depot&#92;&quot;:5010,&#92;&quot;Depot_Name&#92;&quot;:&#92;&quot;Depot-BADAGARI&#92;&quot;,&#92;&quot;Received_NotReceived&#92;&quot;:&#92;&quot;Q&#92;&quot;,&#92;&quot;State&#92;&quot;:&#92;&quot;LAGOS&#92;&quot;,&#92;&quot;Region&#92;&quot;:&#92;&quot;LAGOS&#92;&quot;,&#92;&quot;Location&#92;&quot;:&#92;&quot;BADAGRY&#92;&quot;,&#92;&quot;Material_Transported&#92;&quot;:&#92;&quot;&#92;&#92;&#92;&#92;2.5N,50KG BAGGED CEM2 IBE LINE 3&amp;4&#92;&quot;,&#92;&quot;id&#92;&quot;:18}]&quot;' data-total-rows='416549' data-total-columns='20' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;Delivery_No&quot;,[&quot;unknown&quot;,&quot;str&quot;]],[&quot;STPO_Number&quot;,[&quot;unknown&quot;,&quot;str&quot;]],[&quot;Dispatch_Date&quot;,[&quot;string&quot;,&quot;object&quot;]],[&quot;Dispatch_Time&quot;,[&quot;unknown&quot;,&quot;timedelta64[us]&quot;]],[&quot;Received_Date&quot;,[&quot;string&quot;,&quot;object&quot;]],[&quot;Material&quot;,[&quot;unknown&quot;,&quot;str&quot;]],[&quot;Waybill&quot;,[&quot;unknown&quot;,&quot;str&quot;]],[&quot;Drivers_Name&quot;,[&quot;unknown&quot;,&quot;str&quot;]],[&quot;Truck_No&quot;,[&quot;unknown&quot;,&quot;str&quot;]],[&quot;Issued_Qty&quot;,[&quot;integer&quot;,&quot;int64&quot;]],[&quot;Dispatch_Plant&quot;,[&quot;integer&quot;,&quot;int64&quot;]],[&quot;Plant_Name&quot;,[&quot;unknown&quot;,&quot;str&quot;]],[&quot;Depot&quot;,[&quot;integer&quot;,&quot;int64&quot;]],[&quot;Depot_Name&quot;,[&quot;unknown&quot;,&quot;str&quot;]],[&quot;Received_NotReceived&quot;,[&quot;unknown&quot;,&quot;str&quot;]],[&quot;State&quot;,[&quot;unknown&quot;,&quot;str&quot;]],[&quot;Region&quot;,[&quot;unknown&quot;,&quot;str&quot;]],[&quot;Location&quot;,[&quot;unknown&quot;,&quot;str&quot;]],[&quot;Material_Transported&quot;,[&quot;unknown&quot;,&quot;str&quot;]],[&quot;id&quot;,[&quot;integer&quot;,&quot;int64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "Data successfully read into DataFrame.\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "bkHC",
+      "code_hash": "cae1d237806593bf9d29966223b66ba6",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.19.6"
+  },
+  "cells": [
+    {
+      "id": "setup",
+      "code_hash": "a5575953b9a495ff74c920f31cdd4e51",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Hbol",
+      "code_hash": "3145d283545bae0de15bdb180f55a97d",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Pcui",
+      "code_hash": "03fca4ebae68338d7225fb051f2d1991",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='Pcui-0' random-id='c2236bbf-1a8d-2e64-720c-57b7dabc8994'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;customer_id&#92;&quot;:524,&#92;&quot;store_id&#92;&quot;:1,&#92;&quot;first_name&#92;&quot;:&#92;&quot;Jared&#92;&quot;,&#92;&quot;last_name&#92;&quot;:&#92;&quot;Ely&#92;&quot;,&#92;&quot;email&#92;&quot;:&#92;&quot;jared.ely@sakilacustomer.org&#92;&quot;,&#92;&quot;address_id&#92;&quot;:530,&#92;&quot;activebool&#92;&quot;:true,&#92;&quot;create_date&#92;&quot;:&#92;&quot;2006-02-14&#92;&quot;,&#92;&quot;last_update&#92;&quot;:&#92;&quot;2013-05-26 14:49:45.738000&#92;&quot;,&#92;&quot;active&#92;&quot;:1},{&#92;&quot;customer_id&#92;&quot;:1,&#92;&quot;store_id&#92;&quot;:1,&#92;&quot;first_name&#92;&quot;:&#92;&quot;Mary&#92;&quot;,&#92;&quot;last_name&#92;&quot;:&#92;&quot;Smith&#92;&quot;,&#92;&quot;email&#92;&quot;:&#92;&quot;mary.smith@sakilacustomer.org&#92;&quot;,&#92;&quot;address_id&#92;&quot;:5,&#92;&quot;activebool&#92;&quot;:true,&#92;&quot;create_date&#92;&quot;:&#92;&quot;2006-02-14&#92;&quot;,&#92;&quot;last_update&#92;&quot;:&#92;&quot;2013-05-26 14:49:45.738000&#92;&quot;,&#92;&quot;active&#92;&quot;:1},{&#92;&quot;customer_id&#92;&quot;:2,&#92;&quot;store_id&#92;&quot;:1,&#92;&quot;first_name&#92;&quot;:&#92;&quot;Patricia&#92;&quot;,&#92;&quot;last_name&#92;&quot;:&#92;&quot;Johnson&#92;&quot;,&#92;&quot;email&#92;&quot;:&#92;&quot;patricia.johnson@sakilacustomer.org&#92;&quot;,&#92;&quot;address_id&#92;&quot;:6,&#92;&quot;activebool&#92;&quot;:true,&#92;&quot;create_date&#92;&quot;:&#92;&quot;2006-02-14&#92;&quot;,&#92;&quot;last_update&#92;&quot;:&#92;&quot;2013-05-26 14:49:45.738000&#92;&quot;,&#92;&quot;active&#92;&quot;:1},{&#92;&quot;customer_id&#92;&quot;:3,&#92;&quot;store_id&#92;&quot;:1,&#92;&quot;first_name&#92;&quot;:&#92;&quot;Linda&#92;&quot;,&#92;&quot;last_name&#92;&quot;:&#92;&quot;Williams&#92;&quot;,&#92;&quot;email&#92;&quot;:&#92;&quot;linda.williams@sakilacustomer.org&#92;&quot;,&#92;&quot;address_id&#92;&quot;:7,&#92;&quot;activebool&#92;&quot;:true,&#92;&quot;create_date&#92;&quot;:&#92;&quot;2006-02-14&#92;&quot;,&#92;&quot;last_update&#92;&quot;:&#92;&quot;2013-05-26 14:49:45.738000&#92;&quot;,&#92;&quot;active&#92;&quot;:1},{&#92;&quot;customer_id&#92;&quot;:4,&#92;&quot;store_id&#92;&quot;:2,&#92;&quot;first_name&#92;&quot;:&#92;&quot;Barbara&#92;&quot;,&#92;&quot;last_name&#92;&quot;:&#92;&quot;Jones&#92;&quot;,&#92;&quot;email&#92;&quot;:&#92;&quot;barbara.jones@sakilacustomer.org&#92;&quot;,&#92;&quot;address_id&#92;&quot;:8,&#92;&quot;activebool&#92;&quot;:true,&#92;&quot;create_date&#92;&quot;:&#92;&quot;2006-02-14&#92;&quot;,&#92;&quot;last_update&#92;&quot;:&#92;&quot;2013-05-26 14:49:45.738000&#92;&quot;,&#92;&quot;active&#92;&quot;:1},{&#92;&quot;customer_id&#92;&quot;:5,&#92;&quot;store_id&#92;&quot;:1,&#92;&quot;first_name&#92;&quot;:&#92;&quot;Elizabeth&#92;&quot;,&#92;&quot;last_name&#92;&quot;:&#92;&quot;Brown&#92;&quot;,&#92;&quot;email&#92;&quot;:&#92;&quot;elizabeth.brown@sakilacustomer.org&#92;&quot;,&#92;&quot;address_id&#92;&quot;:9,&#92;&quot;activebool&#92;&quot;:true,&#92;&quot;create_date&#92;&quot;:&#92;&quot;2006-02-14&#92;&quot;,&#92;&quot;last_update&#92;&quot;:&#92;&quot;2013-05-26 14:49:45.738000&#92;&quot;,&#92;&quot;active&#92;&quot;:1},{&#92;&quot;customer_id&#92;&quot;:6,&#92;&quot;store_id&#92;&quot;:2,&#92;&quot;first_name&#92;&quot;:&#92;&quot;Jennifer&#92;&quot;,&#92;&quot;last_name&#92;&quot;:&#92;&quot;Davis&#92;&quot;,&#92;&quot;email&#92;&quot;:&#92;&quot;jennifer.davis@sakilacustomer.org&#92;&quot;,&#92;&quot;address_id&#92;&quot;:10,&#92;&quot;activebool&#92;&quot;:true,&#92;&quot;create_date&#92;&quot;:&#92;&quot;2006-02-14&#92;&quot;,&#92;&quot;last_update&#92;&quot;:&#92;&quot;2013-05-26 14:49:45.738000&#92;&quot;,&#92;&quot;active&#92;&quot;:1},{&#92;&quot;customer_id&#92;&quot;:7,&#92;&quot;store_id&#92;&quot;:1,&#92;&quot;first_name&#92;&quot;:&#92;&quot;Maria&#92;&quot;,&#92;&quot;last_name&#92;&quot;:&#92;&quot;Miller&#92;&quot;,&#92;&quot;email&#92;&quot;:&#92;&quot;maria.miller@sakilacustomer.org&#92;&quot;,&#92;&quot;address_id&#92;&quot;:11,&#92;&quot;activebool&#92;&quot;:true,&#92;&quot;create_date&#92;&quot;:&#92;&quot;2006-02-14&#92;&quot;,&#92;&quot;last_update&#92;&quot;:&#92;&quot;2013-05-26 14:49:45.738000&#92;&quot;,&#92;&quot;active&#92;&quot;:1},{&#92;&quot;customer_id&#92;&quot;:8,&#92;&quot;store_id&#92;&quot;:2,&#92;&quot;first_name&#92;&quot;:&#92;&quot;Susan&#92;&quot;,&#92;&quot;last_name&#92;&quot;:&#92;&quot;Wilson&#92;&quot;,&#92;&quot;email&#92;&quot;:&#92;&quot;susan.wilson@sakilacustomer.org&#92;&quot;,&#92;&quot;address_id&#92;&quot;:12,&#92;&quot;activebool&#92;&quot;:true,&#92;&quot;create_date&#92;&quot;:&#92;&quot;2006-02-14&#92;&quot;,&#92;&quot;last_update&#92;&quot;:&#92;&quot;2013-05-26 14:49:45.738000&#92;&quot;,&#92;&quot;active&#92;&quot;:1},{&#92;&quot;customer_id&#92;&quot;:9,&#92;&quot;store_id&#92;&quot;:2,&#92;&quot;first_name&#92;&quot;:&#92;&quot;Margaret&#92;&quot;,&#92;&quot;last_name&#92;&quot;:&#92;&quot;Moore&#92;&quot;,&#92;&quot;email&#92;&quot;:&#92;&quot;margaret.moore@sakilacustomer.org&#92;&quot;,&#92;&quot;address_id&#92;&quot;:13,&#92;&quot;activebool&#92;&quot;:true,&#92;&quot;create_date&#92;&quot;:&#92;&quot;2006-02-14&#92;&quot;,&#92;&quot;last_update&#92;&quot;:&#92;&quot;2013-05-26 14:49:45.738000&#92;&quot;,&#92;&quot;active&#92;&quot;:1}]&quot;' data-total-rows='599' data-total-columns='10' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;customer_id&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;store_id&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;first_name&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;last_name&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;email&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;address_id&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;activebool&quot;,[&quot;boolean&quot;,&quot;bool&quot;]],[&quot;create_date&quot;,[&quot;date&quot;,&quot;date&quot;]],[&quot;last_update&quot;,[&quot;datetime&quot;,&quot;datetime[\u03bcs]&quot;]],[&quot;active&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+git_notebook/.venv
+load_dataset_m365/.venv
+load_dataset_m365/.env
+marimo-test/.venv
+pyspark/.venv
